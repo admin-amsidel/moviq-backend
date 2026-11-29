@@ -1,0 +1,15 @@
+target/
+db/
+secrets.properties
+*.log
+.git/
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+*.iml
+.env
+.dockerignore
+Dockerfile

@@ -1,0 +1,10 @@
+target/
+secrets.properties
+data/
+*.log
+.idea/
+*.iml
+.vscode/
+
+# Database backups made by db/backup/db-tool (customer data)
+db-backups/
